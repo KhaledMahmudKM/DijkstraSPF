@@ -1,0 +1,43 @@
+{
+  "nodes": [
+    {
+      "id": "A"
+    },
+    {
+      "id": "B"
+    },
+    {
+      "id": "C"
+    },
+    {
+      "id": "D"
+    }
+  ],
+  "edges": [
+    {
+      "source": "A",
+      "target": "B",
+      "cost": "2"
+    },
+    {
+      "source": "A",
+      "target": "C",
+      "cost": "5"
+    },
+    {
+      "source": "B",
+      "target": "C",
+      "cost": "1"
+    },
+    {
+      "source": "B",
+      "target": "D",
+      "cost": "3"
+    },
+    {
+      "source": "C",
+      "target": "D",
+      "cost": "2"
+    }
+  ]
+}

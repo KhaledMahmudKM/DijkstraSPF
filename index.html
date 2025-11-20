@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="author" content="Khaled Mahmud" />
+  <meta name="description" content="Interactive draggable graph visualization with D3.js, supporting directed and undirected graphs with Dijkstra's shortest path algorithm." />
+  <meta name="keywords" content="Dijkstra algorithm, SPF, Shortest Path First, directed graph, undirected graph, graph visualization, JSON import/export, SVG export, draggable nodes, force layout" />
+  <meta name="robots" content="index, follow" />  
+  <title>Visualize Dijkstra's SPF</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="divider.js"></script>
+</head>
+<body>
+<div id="containerRoot">
+
+<!-- Left panel  -->
+  <div id="controlPane">
+  <div class="padContainer">
+    <h3-km>Graph Input</h3-km>
+    <button id="loadJson">Load Graph (JSON)</button>
+    <label>Nodes:</label><br>
+    <textarea id="nodesInput" rows="3">A B C D E F G H</textarea><br><br>
+
+    <label>Edges (source target weight):</label><br>
+    <textarea id="edgesInput" rows="6">
+A B 5
+A C 3
+B E 1
+C D 2
+D C 9
+D F 8
+D B 2
+E F 4
+E G 1
+F C 2
+F G 1
+G E 5
+G H 2
+  </textarea><br><br>
+
+    <label>Graph Type:</label>
+    <div id="graphTypeContainer">
+      <input type="radio" id="directed" name="graphType" value="directed" checked>
+      <label for="directed">Directed</label><br>
+
+      <input type="radio" id="undirected" name="graphType" value="undirected">
+      <label for="undirected">Undirected</label>
+    </div>
+    <br>
+    <hr>
+
+    <button id="updateGraph">Plot Graph</button>
+    <button id="saveJson">Save Graph (JSON)</button>
+    <input type="file" id="loadJsonFile" accept="application/json" style="display:none" />
+    <button id="saveSvg">Save Graph (SVG)</button>
+    <br>
+    <hr>
+    <label>Root node:</label><br>
+    <textarea id="rootNode" rows="1">A</textarea><br>
+    <button id="shortestBtn">Run Dijkstra's SPF</button>
+
+    <h5-km>Output</h5-km>
+    <textarea id="outputBox" rows="6" readonly></textarea>    
+
+  </div>
+  </div>
+
+  <div class="divider" id="divider1"></div>
+<!-- Middle panel  -->
+
+  <div id="graphPane">
+    <svg id="svgGraph" width="800" height="600" ></svg>
+  </div>
+
+
+  <div class="divider" id="divider2"></div>
+<!-- Right panel  -->
+  <div id="logPane">
+
+    <h3-km>Logs</h3-km><button id="clearLog">Clear Log</button>
+    <textarea id="logBox" rows="15" readonly></textarea>    
+    
+  </div>
+</div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

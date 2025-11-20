@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "A"
+    },
+    {
+      "id": "B"
+    },
+    {
+      "id": "C"
+    },
+    {
+      "id": "D"
+    },
+    {
+      "id": "E"
+    },
+    {
+      "id": "F"
+    },
+    {
+      "id": "G"
+    },
+    {
+      "id": "H"
+    }
+  ],
+  "edges": [
+    {
+      "source": "A",
+      "target": "B",
+      "cost": "5"
+    },
+    {
+      "source": "A",
+      "target": "C",
+      "cost": "3"
+    },
+    {
+      "source": "B",
+      "target": "E",
+      "cost": "1"
+    },
+    {
+      "source": "C",
+      "target": "D",
+      "cost": "2"
+    },
+    {
+      "source": "D",
+      "target": "C",
+      "cost": "9"
+    },
+    {
+      "source": "D",
+      "target": "F",
+      "cost": "8"
+    },
+    {
+      "source": "D",
+      "target": "B",
+      "cost": "2"
+    },
+    {
+      "source": "E",
+      "target": "F",
+      "cost": "4"
+    },
+    {
+      "source": "E",
+      "target": "G",
+      "cost": "1"
+    },
+    {
+      "source": "F",
+      "target": "C",
+      "cost": "2"
+    },
+    {
+      "source": "F",
+      "target": "G",
+      "cost": "1"
+    },
+    {
+      "source": "G",
+      "target": "E",
+      "cost": "5"
+    },
+    {
+      "source": "G",
+      "target": "H",
+      "cost": "2"
+    }
+  ]
+}
